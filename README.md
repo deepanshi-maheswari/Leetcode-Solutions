@@ -473,6 +473,7 @@
 | [2293-min-max-game](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2293-min-max-game) |
 | [2347-best-poker-hand](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2347-best-poker-hand) |
 | [2399-check-distances-between-same-letters](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2399-check-distances-between-same-letters) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -788,6 +789,7 @@
 | [0526-beautiful-arrangement](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/0526-beautiful-arrangement) |
 | [1386-cinema-seat-allocation](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [1655-distribute-repeating-integers](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1655-distribute-repeating-integers) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2429-minimize-xor](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2429-minimize-xor) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -964,6 +966,7 @@
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2396-strictly-palindromic-number) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Binary Lifting
 |  |
 | ------- |
