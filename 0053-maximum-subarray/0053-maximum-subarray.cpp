@@ -4,16 +4,18 @@ public:
         int n = nums.size();
 
         int sum = 0;
-        int ans = nums[0];
-        for(int j = 0; j < n; j++){
-            sum += nums[j];
-            ans = max(ans, sum);
+        int maxSum = INT_MIN;
+
+        for(int i = 0; i < n; i++){
+            sum += nums[i];
+
+            maxSum = max(maxSum, sum);
 
             if(sum < 0){
                 sum = 0;
             }
         }
 
-        return ans;
+        return maxSum;
     }
 };
