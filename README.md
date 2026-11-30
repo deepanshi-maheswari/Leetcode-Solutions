@@ -232,6 +232,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3312-sorted-gcd-pair-queries](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -489,6 +490,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3364-minimum-positive-sum-subarray](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -546,6 +548,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3146-permutation-difference-between-two-strings](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3312-sorted-gcd-pair-queries](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
+| [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
