@@ -3,22 +3,22 @@ public:
     int maxProduct(vector<int>& nums) {
         int n = nums.size();
 
-        int ans = nums[0];
-        int left = 1;
-        int right = 1;
+        int mx = nums[0];
+        int mn = nums[0];
+        int maxProduct = nums[0];
 
-        for(int i = 0; i < n; i++){
-            if(left == 0)
-                left = 1;
-            if(right == 0)
-                right = 1;
+        for(int i = 1; i < n; i++){
+            int x = nums[i];
 
-            left = left * nums[i];
-            right = right * nums[n - i - 1];
+            if(x < 0){
+                swap(mn, mx);
+            }
 
-            ans = max(ans, max(left, right));
+            mx = max(x, mx* x);
+            mn = min(x, mn*x);
+            maxProduct = max(maxProduct, mx);          
         }
 
-        return ans;
+        return maxProduct;
     }
 };
