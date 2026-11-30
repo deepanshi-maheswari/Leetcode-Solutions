@@ -11,55 +11,28 @@
 class Solution {
 public:
     ListNode* removeElements(ListNode* head, int val) {
-        
-        // ListNode dummy(0);
-        // dummy.next = head;
-
-        // ListNode* prev = &dummy;
-        // ListNode* curr = head;
-
-        // while (curr != NULL) {
-
-        //     if (curr->val == val) {
-        //         prev->next = curr->next;
-        //         ListNode* temp = curr;
-        //         curr = curr->next;
-        //         delete temp;
-        //     }
-        //     else {
-        //         prev = curr;
-        //         curr = curr->next;
-        //     }
-        // }
-
-        // return dummy.next;
+        if(head == NULL){
+            return NULL;
+        }
 
         while(head != NULL && head->val == val){
-            ListNode* temp = head;
+            ListNode* del = head;
             head = head->next;
-            temp->next = NULL;
-            delete temp;
+            delete del;
         }
 
-        if(head == NULL)
-            return NULL;
+        ListNode* temp = head;
 
-
-        //if multiple same val present then:
-        ListNode* curr = head;
-        
-        while(curr->next != NULL){
-            if(curr->next->val == val){
-                ListNode* temp = curr->next;
-                curr->next = curr->next->next;
-                //temp->next = NULL;
-                delete temp; 
+        while(temp != NULL && temp->next != NULL){
+            if(temp->next->val == val){
+                ListNode* del = temp->next;
+                temp->next = temp->next->next;
+                delete del;
             }
             else{
-                curr = curr->next;
+                temp = temp->next;
             }
         }
-
 
         return head;
     }
