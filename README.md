@@ -483,6 +483,7 @@
 | [2347-best-poker-hand](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2347-best-poker-hand) |
 | [2399-check-distances-between-same-letters](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2399-check-distances-between-same-letters) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+| [2765-longest-alternating-subarray](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2765-longest-alternating-subarray) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -850,6 +851,7 @@
 | ------- |
 | [0970-powerful-integers](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/0970-powerful-integers) |
 | [1291-sequential-digits](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1291-sequential-digits) |
+| [2765-longest-alternating-subarray](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2765-longest-alternating-subarray) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
