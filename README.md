@@ -487,6 +487,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2293-min-max-game](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2293-min-max-game) |
+| [2295-replace-elements-in-an-array](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2347-best-poker-hand](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2347-best-poker-hand) |
 | [2399-check-distances-between-same-letters](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2399-check-distances-between-same-letters) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
@@ -552,6 +553,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [1655-distribute-repeating-integers](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1655-distribute-repeating-integers) |
+| [2295-replace-elements-in-an-array](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2347-best-poker-hand](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2347-best-poker-hand) |
 | [2399-check-distances-between-same-letters](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2399-check-distances-between-same-letters) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -682,6 +684,7 @@
 | [1929-concatenation-of-array](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2293-min-max-game](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2293-min-max-game) |
+| [2295-replace-elements-in-an-array](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
