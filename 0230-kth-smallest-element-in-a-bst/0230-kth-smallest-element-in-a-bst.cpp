@@ -11,28 +11,20 @@
  */
 class Solution {
 public:
-    int kthSmallest(TreeNode* root, int& k) {
-        //base case
+    vector<int> ans;
+    void inorder(TreeNode* root){
         if(root == NULL){
-            return -1; //reflects base condition reached 
+            return;
         }
 
+        inorder(root->left);
+        ans.push_back(root->val);
+        inorder(root->right);
+    }
+    
+    int kthSmallest(TreeNode* root, int k) {
+        inorder(root);
 
-        //INORDER
-
-        //left
-        int leftAns = kthSmallest(root->left, k);
-        if(leftAns != -1){
-            return leftAns;
-        }
-        //N - root call
-        k--;
-        if(k == 0){
-            return root->val;
-        }
-        //right
-        int rightAns = kthSmallest(root->right, k); 
-
-        return rightAns;
+        return ans[k - 1];
     }
 };
