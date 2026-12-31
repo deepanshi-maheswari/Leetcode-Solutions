@@ -790,6 +790,7 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/0684-redundant-connection) |
+| [1791-find-center-of-star-graph](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/deepanshi-maheswari/Leetcode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
